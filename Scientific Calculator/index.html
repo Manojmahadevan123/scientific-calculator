@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="heading">
+      <h1>Scientific Calculator</h1>
+      <div class="mode-toggle">
+        <button id="btn-deg" class="mode active">DEG</button>
+        <button id="btn-rad" class="mode">RAD</button>
+      </div>
+    </div>
+
+    <div class="display">
+      <input type="text" id="screen" placeholder="0" readonly />
+    </div>
+
+    <div class="btns">
+      <div class="rows">
+        <button id="ce">CE</button>
+        <button data-func="fact">x!</button>
+        <button>(</button>
+        <button>)</button>
+        <button>%</button>
+        <button id="ac">AC</button>
+      </div>
+      <div class="rows">
+        <button data-func="sin">sin</button>
+        <button data-func="pi">π</button>
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button>÷</button>
+      </div>
+      <div class="rows">
+        <button data-func="cos">cos</button>
+        <button data-func="log">log</button>
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button>x</button>
+      </div>
+      <div class="rows">
+        <button data-func="tan">tan</button>
+        <button data-func="sqrt">√</button>
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>-</button>
+      </div>
+      <div class="rows">
+        <button data-func="e">e</button>
+        <button data-func="pow">xʸ</button>
+        <button>0</button>
+        <button>.</button>
+        <button id="eval">=</button>
+        <button>+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
